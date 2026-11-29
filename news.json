@@ -1,6 +1,17 @@
 {
   "eintraege": [
     {
+      "datum": "2026-11-29",
+      "titel": "Neue Seite: Leitfäden & Lernmaterial",
+      "text": "Alle Leitfäden und Cheat-Sheets jetzt an einem Ort: 13 aus dem Plattform-Material plus 20 aus dem externen Leitfaden-Bestand – als PDF, direkt abrufbar. Erreichbar über den neuen Menüpunkt „Leitfäden“ im Header.",
+      "links": [
+        {
+          "label": "Zu den Leitfäden",
+          "url": "/leitfaeden.html"
+        }
+      ]
+    },
+    {
       "datum": "2026-11-27",
       "titel": "News-Seite eingeführt",
       "text": "Neu: Diese News-Seite. Größere Änderungen an Plattform, Simulationen und Material werden hier mit Datum eingetragen.",
