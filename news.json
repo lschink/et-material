@@ -1,0 +1,113 @@
+{
+  "eintraege": [
+    {
+      "datum": "2026-11-27",
+      "titel": "News-Seite eingeführt",
+      "text": "Neu: Diese News-Seite. Größere Änderungen an Plattform, Simulationen und Material werden hier mit Datum eingetragen.",
+      "links": [
+        {
+          "label": "Alle Simulationen",
+          "url": "/simulationen/"
+        }
+      ]
+    },
+    {
+      "datum": "2026-11-27",
+      "titel": "Punktangaben aus allen Aufgaben entfernt",
+      "text": "Die Angaben „(1 P)\", „(2 P)\" usw. sind aus sämtlichen Aufgabenstellungen und Lösungen entfernt – die Aufgaben lesen sich jetzt ohne Punkteverteilung.",
+      "links": []
+    },
+    {
+      "datum": "2026-11-27",
+      "titel": "Mind-Map: L für Leitfäden",
+      "text": "Die Wissens-Mindmap zeigt jetzt ein grünes L bei allen Themen mit Leitfaden (PDF) – zusätzlich zu M (Musterprüfung) und V (Erklärvideo).",
+      "links": [
+        {
+          "label": "Zur Mind-Map",
+          "url": "/mindmap.html"
+        }
+      ]
+    },
+    {
+      "datum": "2026-11-27",
+      "titel": "Simulationen mit Aufgaben verknüpft",
+      "text": "Asynchronmotor (Schlupf, Drehfeld) und Stern-Dreieck-Anlauf sind jetzt direkt aus den passenden Aufgaben heraus erreichbar – und umgekehrt.",
+      "links": [
+        {
+          "label": "Asynchronmotor-Simulation",
+          "url": "/simulationen/5_Motoren/11_Drehfeld_Asynchronmotor/"
+        },
+        {
+          "label": "Stern-Dreieck-Simulation",
+          "url": "/simulationen/4_Wechselstrom/15_Stern_Dreieck_Umschaltung/"
+        }
+      ]
+    },
+    {
+      "datum": "2026-11-26",
+      "titel": "Erklärvideo zur Stern-Dreieck-Umschaltung",
+      "text": "Die Stern-Dreieck-Simulation hat jetzt ein Erklärvideo (Button „▶ Video“ oben). Außerdem: Direktlinks zu Aufgaben funktionieren wieder zuverlässig – die gesuchte Aufgabe wird jetzt mittig angezeigt.",
+      "links": [
+        {
+          "label": "Zur Simulation",
+          "url": "/simulationen/4_Wechselstrom/15_Stern_Dreieck_Umschaltung/"
+        }
+      ]
+    },
+    {
+      "datum": "2026-11-24",
+      "titel": "Stern-Dreieck: Schaltpläne und Messstellen",
+      "text": "Neu in der Stern-Dreieck-Simulation: Motor-Skizze mit den drei Wicklungen, Schaltpläne beider Brücken (Stern waagrecht, Dreieck-Kamm) und das Messstellen-Diagramm – warum die Wicklung 230 V sieht, obwohl 400 V am Netz anliegen.",
+      "links": [
+        {
+          "label": "Zur Simulation",
+          "url": "/simulationen/4_Wechselstrom/15_Stern_Dreieck_Umschaltung/"
+        }
+      ]
+    },
+    {
+      "datum": "2026-11-24",
+      "titel": "Drehmoment-Spule: 3D-Ansicht und Kräfte-Dreieck",
+      "text": "Die Simulation zur stromdurchflossenen Spule zeigt die Kräfte jetzt in allen Ansichten konsistent (Drei-Finger-Regel, mit Regel-Dreibein). Neu: isolierte Ansicht des Kräfte-Dreiecks mit Hebelarm (b/2)·sin α – und alles jetzt auch auf dem Handy gut lesbar.",
+      "links": [
+        {
+          "label": "Zur Simulation",
+          "url": "/simulationen/2_Dynamik/2.10_Drehmoment_Spule/"
+        }
+      ]
+    },
+    {
+      "datum": "2026-11-23",
+      "titel": "Physik-Bereich: Kinematik aus dem Kursheft",
+      "text": "Der Physik-Bereich ist gewachsen: fünf neue Simulationen (Diagramm-Labor, Luftwiderstand, g-Messung, schiefe Ebene, senkrechter Wurf) und acht neue Aufgaben (11–18) mit Musterlösungen, Zeichnungen und Druck-PDFs.",
+      "links": [
+        {
+          "label": "Zur Physik-Mechanik",
+          "url": "/physik/mechanik/"
+        }
+      ]
+    },
+    {
+      "datum": "2026-11-22",
+      "titel": "Einheitliche Video-Einbindung",
+      "text": "Erklärvideos erscheinen jetzt überall gleich: Button in der Kopfzeile der Simulation, das Video öffnet sich in einem Fenster auf der Seite. Auch neue Offline-Aufgabe zum Drehmoment der Spule mit Zeichnungen.",
+      "links": [
+        {
+          "label": "Beispiel: Drehmoment-Spule",
+          "url": "/simulationen/2_Dynamik/2.10_Drehmoment_Spule/"
+        }
+      ]
+    },
+    {
+      "datum": "2026-11-21",
+      "titel": "Motorkompensation: Leitfaden und Cheat-Sheet",
+      "text": "Neues Lernmaterial zur Motorkompensation (Blindleistung, Parallelkondensator) sowie eine neue Aufgabe zu Teilentladungen – dazu passende Dreiecke in den RLC-Unterlagen.",
+      "links": [
+        {
+          "label": "Leitfaden Motorkompensation (PDF)",
+          "url": "https://lschink.github.io/et-material/material/02_Leistung_und_Motorkompensation/Leitfaden_Motorkompensation.pdf"
+        }
+      ]
+    }
+  ]
+}
