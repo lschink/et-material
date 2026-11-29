@@ -2,6 +2,18 @@
   "eintraege": [
     {
       "datum": "2026-11-29",
+      "art": "meeting",
+      "titel": "Meetings – Protokolle und Vereinbarungen",
+      "text": "Alle Meetings rund um die Lernplattform: besprochene Änderungen, Protokolle und offene Punkte sind im gemeinsamen Meeting-Dokument gesammelt.",
+      "links": [
+        {
+          "label": "Meeting-Dokument (Google Docs)",
+          "url": "https://docs.google.com/document/d/1XdawifySciEjwqyiogl4BhP5X7RGb0RgsvEHtdc0fvo/edit?tab=t.0"
+        }
+      ]
+    },
+    {
+      "datum": "2026-11-29",
       "titel": "Neue Seite: Leitfäden & Lernmaterial",
       "text": "Alle Leitfäden und Cheat-Sheets jetzt an einem Ort: 13 aus dem Plattform-Material plus 20 aus dem externen Leitfaden-Bestand – als PDF, direkt abrufbar. Erreichbar über den neuen Menüpunkt „Leitfäden“ im Header.",
       "links": [
