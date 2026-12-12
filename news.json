@@ -2,6 +2,21 @@
   "eintraege": [
     {
       "datum": "2026-12-12",
+      "titel": "PDF-Leitfäden aktualisiert und bereinigt",
+      "text": "Die verlinkten PDF-Leitfäden wurden geprüft: Die sechs Gleichstrom-PDFs wurden aus den TeX-Quellen neu gebaut und enthalten keine Prism-/Session-Links mehr. Außerdem wurden die Magnetismus-, RLC-, Filter-, Schwingkreis-, Drehstrom- und Lorentzkraft-Leitfäden überarbeitet bzw. aktualisiert. Fremdbezogene Magnetismus-Buchbilder wurden aus der Online-Seite entfernt.",
+      "links": [
+        {
+          "label": "Leitfäden & Lernmaterial",
+          "url": "/leitfaeden.html"
+        },
+        {
+          "label": "Magnetismus (interaktiv)",
+          "url": "/Leitfaeden_Online/3_Induktion_Magnetismus/"
+        }
+      ]
+    },
+    {
+      "datum": "2026-12-12",
       "titel": "Leitfäden online + Magnetismus-Kompendium v6.4",
       "text": "Neuer Bereich „Leitfäden online“ mit Themenfeld-Übersicht. Erstes Thema: Induktion & Magnetismus als interaktiver HTML-Leitfaden inkl. PDF-Download (Magnetismus-Kompendium v6.4, Originalbasis). Zusätzlich ist eine Probeklausuren-Seite im Aufgabenbereich verlinkt.",
       "links": [
